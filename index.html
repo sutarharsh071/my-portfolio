@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Sutar - Creative Graphic Designer</title>
+    <meta name="description" content="Portfolio of Harsh Sutar, a creative graphic designer and CSBS student at KIT Kolhapur.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-blob blob-1"></div>
+        <div class="glow-blob blob-2"></div>
+        <div class="glow-blob blob-3"></div>
+        <div class="glow-blob blob-4"></div>
+    </div>
+
+    <div class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section hidden-anim">
+            <div class="hero-content">
+                <div class="hero-badge glass-panel-sm">
+                    👋 Hi, I'm Harsh Sutar
+                </div>
+                <h1 class="hero-title">
+                    Creative <br>
+                    <span class="gradient-text">Graphic Designer</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Crafting high-impact visual systems with creativity and logic. Let's build something extraordinary together.
+                </p>
+                <div class="hero-buttons">
+                    <button class="primary-btn glow-btn" onclick="document.querySelector('.projects-section').scrollIntoView({behavior: 'smooth'})">
+                        EXPLORE MY WORK
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                    <button class="secondary-btn glass-btn" onclick="document.querySelector('.contact-section').scrollIntoView({behavior: 'smooth'})">
+                        CONTACT ME
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-container glass-panel">
+                    <div class="avatar-glow"></div>
+                    <img src="1777187843192.png" alt="Harsh Sutar - Avatar" class="floating-avatar modern-avatar">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section hidden-anim">
+            <div class="glass-panel intro-panel">
+                <h2>Hi, I'm Harsh Sutar,<br>a graphic designer</h2>
+                <p>As a CSBS student at KIT Kolhapur, I don't just create designs; I build visual systems. My approach combines the creativity needed for high-impact posters with the structured logic required for business applications. I am looking for an internship where I can apply my proficiency in Figma and Canva to help your team deliver professional, ready-to-execute designs.</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section hidden-anim">
+            <div class="projects-title-wrapper">
+                <h2 class="vertical-title">PROJECTS</h2>
+            </div>
+            <div class="project-preview-wrapper glass-panel">
+                <div class="project-gallery">
+                    <img src="standee 2026.png" alt="Standee 2026" class="gallery-img img-1">
+                    <img src="fortune academy standee.jpg" alt="Fortune Academy Standee" class="gallery-img img-2">
+                    <img src="kadak bundi ladu.png" alt="Kadak Bundi Ladu" class="gallery-img img-3">
+                    <img src="chirmura ladu.jpg" alt="Chirmura Ladu" class="gallery-img img-4">
+                    <img src="rajgira ladu.jpg" alt="Rajgira Ladu" class="gallery-img img-5">
+                </div>
+                <a href="my project.pdf" download class="primary-btn" style="text-decoration: none;">
+                    EXPLORE MY PROJECT
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 16 16 12 12 8"></polyline><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section hidden-anim">
+            <div class="contact-card glass-panel">
+                <div class="contact-left">
+                    <h2 class="contact-heading">GET IN TOUCH</h2>
+                    <div class="contact-info">
+                        <div class="info-block">
+                            <span class="info-label">EMAIL</span>
+                            <span class="info-value">sutarharsh071@gmail.com</span>
+                        </div>
+                        <div class="info-block">
+                            <span class="info-label">LOCATION</span>
+                            <span class="info-value">Kolhapur, India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form class="contact-form" id="contactForm">
+                        <!-- EmailJS handles authentication, no hidden access key needed here -->
+                        <div class="form-group">
+                            <label>FULL NAME:</label>
+                            <input type="text" name="name" id="name" placeholder=" " required>
+                        </div>
+                        <div class="form-group">
+                            <label>EMAIL ADDRESS:</label>
+                            <input type="email" name="email" id="email" placeholder=" " required>
+                        </div>
+                        <div class="form-group">
+                            <label>MESSAGE:</label>
+                            <textarea name="message" id="message" rows="4" placeholder=" " required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="primary-btn" style="margin-top: 1rem;" id="submitBtn">SEND MESSAGE</button>
+                        </div>
+                        <div id="formStatus" style="margin-top: 1rem; font-size: 0.9rem; display: none;"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
